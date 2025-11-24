@@ -1,0 +1,154 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #280852;
+    background-image: url(./images/.);
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #040d27;
+    padding: 10px;
+}
+
+.icono-home {
+    width: 150px;
+    height: auto;
+    padding-left: 20px;
+}
+
+h1 {
+    color: #fff;
+    font-size: 24px;
+    text-align: center;
+    flex-grow: 1;
+}
+
+button {
+    background-color: #f90;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    margin-left: auto;
+    padding: 10px 15px;
+    margin-right: 5px;
+}
+
+button:hover {
+    background-color: #e80;
+}
+
+
+
+.botones {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.botones a {
+    padding: 10px 15px;
+    font-size: 16px;
+    font-weight: bold;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+#botonAccion { background-color: #10477e; }
+#botonComedia { background-color: #FF4500; }
+#botonDrama { background-color: #5609b9; }
+#botonTerror { background-color: #530a0a; }
+#botonCienciaFiccion { background-color: #0e5dd4; }
+#botonFavoritos { background-color: #228B22;}
+
+.buscador{
+    display: block;
+    justify-content: center;
+    padding-left: 20px;
+}
+
+.buscador button{
+    background-color: #e6332a;
+    color: #f7f7f7;
+    width: 90px;
+}
+
+
+input{
+    width: 260px;
+    height: 40px;
+}
+
+#resultados {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 20px;
+    justify-content: center;
+}
+
+.card {
+    width: 260px;
+    background-color: #f7f7f7;
+    border-radius: 10px;
+    border: 2px solid #ddd;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    padding: 15px;
+    transition: transform 0.2s ease;
+    cursor: default;
+    
+}
+
+
+.card img {
+    width: 100%;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.card img {
+    width: 80%;
+    height: auto;
+    margin: 0 auto;
+    border-radius: 10px;
+}
+
+.card h2 {
+    font-size: 20px;
+    color: #333;
+    margin: 10px 0;
+}
+
+.card p {
+    font-size: 16px;
+    color: #666;
+}
+
+@media (max-width: 600px) {
+    nav {
+        flex-direction: column;
+    }
+    
+    .botones {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .card {
+        width: 90%;
+        margin: 0 auto;
+    }
+}

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Peliculas por genero</title>
+    <link rel="stylesheet" href="estilos/styles.css">
+</head>
+<body>
+    <nav>
+        <a href="index.html"><img src="images/CINEMAX LOGO.png" class="icono-home" alt="Inicio"></a>
+        <h1>Peliculas por Genero</h1>
+        <button id="favoritosBtn">Favoritos (<span id="ContadorFavoritos">0</span>)</button>
+    </nav>
+
+    <div class="botones">
+        <a id="botonAccion" href="generos.html?genero=28">Acción</a>
+        <a id="botonComedia" href="generos.html?genero=35">Comedia</a>
+        <a id="botonDrama" href="generos.html?genero=18">Drama</a>
+        <a id="botonTerror" href="generos.html?genero=27">Terror</a>
+        <a id="botonCienciaFiccion" href="generos.html?genero=878">Ciencia Ficción</a>
+        
+    </div>
+
+    <div class="buscador">
+        <input type="text" id="buscador" placeholder="Buscar Pelicula por nombre">
+        <button id="buscarBtn">Buscar</button>
+    </div>
+
+    <div id="resultados"></div>
+    
+    <script src="js/Pelicula.js" defer></script>
+    <script src="js/favoritos.js" defer></script>
+    <script src="js/app.js" defer></script>
+    <script src="js/detalles.js" defer></script>
+</body>
+</html>
